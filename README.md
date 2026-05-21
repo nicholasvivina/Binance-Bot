@@ -25,15 +25,14 @@ A clean, production-grade Python CLI application for placing orders on [Binance 
 
 ```
 trading_bot/
-├── bot/
-│   ├── __init__.py          # Package metadata
-│   ├── client.py            # Binance REST API client (signing, retries, HTTP)
-│   ├── orders.py            # Order placement logic + OrderResult dataclass
-│   ├── validators.py        # Input validation for all parameters
-│   ├── logging_config.py    # Rotating file + console logging setup
-│   └── cli.py               # CLI entry point (argparse sub-commands)
-├── logs/
-│   └── trading_bot.log      # Auto-created on first run
+|
+│
+│── client.py            # Binance REST API client (signing, retries, HTTP)
+│── orders.py            # Order placement logic + OrderResult dataclass
+│── validators.py        # Input validation for all parameters
+│── logging_config.py    # Rotating file + console logging setup
+│── cli.py               # CLI entry point (argparse sub-commands)
+|
 ├── .env.example             # Credential template
 ├── requirements.txt
 └── README.md
