@@ -11,8 +11,8 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 from typing import Any, Dict, Optional
 
-from .client import BinanceFuturesClient, BinanceAPIError, BinanceNetworkError
-from .logging_config import get_logger
+from client import BinanceFuturesClient, BinanceAPIError, BinanceNetworkError
+from logging_config import get_logger
 
 logger = get_logger("orders")
 

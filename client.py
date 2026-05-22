@@ -18,7 +18,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-from .logging_config import get_logger
+from logging_config import get_logger
 
 logger = get_logger("client")
 
